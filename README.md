@@ -18,7 +18,7 @@ Model regresi linear berganda yang memprediksi koefisien lift (Cl) airfoil dari 
 | --- | --- |
 | `Tubes_Regresi_Cl_Airfoil.ipynb` | Notebook utama: EDA, matriks korelasi, preprocessing, training, evaluasi, uji subset CST, validasi, prediksi, dan demo interaktif |
 | `COMPILED AIRFOIL DATA.csv` | Dataset (33.705 baris), dari [kanakaero/Dataset-of-Aerodynamic-and-Geometric-Coefficients-of-Airfoils](https://github.com/kanakaero/Dataset-of-Aerodynamic-and-Geometric-Coefficients-of-Airfoils) |
-| `laporan/` | Laporan tugas besar (`Laporan_Tubes_Regresi_Cl_Airfoil.docx`) |
+| `laporan/` | Laporan final tugas besar: `Laporan Tubes AI - Kelompok 6.pdf` dan versi Word (`.docx`) |
 | `perhitungan_manual/` | Hasil perhitungan manual kasus uji (pindaian tulisan tangan) |
 
 ## Cara menjalankan
