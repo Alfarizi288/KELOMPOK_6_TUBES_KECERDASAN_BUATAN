@@ -16,9 +16,9 @@ Model regresi linear berganda yang memprediksi koefisien lift (Cl) airfoil dari 
 
 | File | Isi |
 | --- | --- |
-| `Tubes_Regresi_Cl_Airfoil.ipynb` | Notebook utama: EDA, preprocessing, training, evaluasi, validasi, prediksi, dan demo interaktif |
+| `Tubes_Regresi_Cl_Airfoil.ipynb` | Notebook utama: EDA, matriks korelasi, preprocessing, training, evaluasi, uji subset CST, validasi, prediksi, dan demo interaktif |
 | `COMPILED AIRFOIL DATA.csv` | Dataset (33.705 baris), dari [kanakaero/Dataset-of-Aerodynamic-and-Geometric-Coefficients-of-Airfoils](https://github.com/kanakaero/Dataset-of-Aerodynamic-and-Geometric-Coefficients-of-Airfoils) |
-| `laporan/` | Laporan tugas besar (PDF) |
+| `laporan/` | Laporan tugas besar (`Laporan_Tubes_Regresi_Cl_Airfoil.docx`) |
 | `perhitungan_manual/` | Hasil perhitungan manual kasus uji (pindaian tulisan tangan) |
 
 ## Cara menjalankan
@@ -32,6 +32,6 @@ Library: pandas, numpy, matplotlib, seaborn, scikit-learn, statsmodels, scipy, i
 
 ## Reproduksibilitas
 
-Semua proses acak memakai `random_state = 42`. Data dibagi 80:20 per geometri airfoil (`GroupShuffleSplit`), sehingga tidak ada bentuk airfoil yang muncul sekaligus di data latih dan data uji.
+Semua proses acak memakai `random_state = 42`. Data dibagi 80:20 per geometri airfoil (`GroupShuffleSplit`), sehingga tidak ada bentuk airfoil yang muncul sekaligus di data latih dan data uji. Perbandingan dengan pembagian per baris dan per nama airfoil ada di notebook bagian 8.9.
 
 Hasil utama: R² uji 0,9490, MAE 0,0581, RMSE 0,0903; 5-fold R² 0,9543 ± 0,0026.
